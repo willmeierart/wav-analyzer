@@ -1,0 +1,933 @@
+{
+  "01 - Co3mo3": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0341,
+      -0.0304
+    ],
+    "clarityMin": -0.0304,
+    "clarityMax": 0.0341,
+    "clarityMean": 0.0018,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "peak_techno",
+      "melodic"
+    ],
+    "manifestClarity": -0.0091
+  },
+  "01 Eternal Return": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0574,
+      -0.1672
+    ],
+    "clarityMin": -0.1672,
+    "clarityMax": -0.0574,
+    "clarityMean": -0.1123,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "muddy"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": -0.0998
+  },
+  "01 Love Transients": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0571,
+      0.1484
+    ],
+    "clarityMin": 0.0571,
+    "clarityMax": 0.1484,
+    "clarityMean": 0.1028,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "clean"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": -0.0615
+  },
+  "01 Questionmark 1": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0895,
+      -0.056
+    ],
+    "clarityMin": -0.056,
+    "clarityMax": 0.0895,
+    "clarityMean": 0.0167,
+    "leanings": [
+      "clean",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "dnb",
+      "melodic"
+    ],
+    "manifestClarity": 0.1089
+  },
+  "01-the_hacker-turborave": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.2109,
+      -0.1846
+    ],
+    "clarityMin": -0.2109,
+    "clarityMax": -0.1846,
+    "clarityMean": -0.1977,
+    "leanings": [
+      "muddy",
+      "muddy"
+    ],
+    "genres": [
+      "melodic",
+      "peak_techno"
+    ],
+    "manifestClarity": -0.0086
+  },
+  "01. Helga Neuer, Zeta reticula - Firebird": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0943,
+      -0.0134
+    ],
+    "clarityMin": -0.0943,
+    "clarityMax": -0.0134,
+    "clarityMean": -0.0538,
+    "leanings": [
+      "muddy",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "lofi",
+      "melodic"
+    ],
+    "manifestClarity": -0.0454
+  },
+  "02 - Deepening 991 (Carl Finlow Remix)": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0873,
+      0.2064
+    ],
+    "clarityMin": -0.0873,
+    "clarityMax": 0.2064,
+    "clarityMean": 0.0595,
+    "leanings": [
+      "muddy",
+      "clean"
+    ],
+    "genres": [
+      "melodic",
+      "lofi"
+    ],
+    "manifestClarity": -0.1097
+  },
+  "02 Ale By The Sea": {
+    "kind": "good",
+    "clarityRuns": [
+      0.1213,
+      0.0604
+    ],
+    "clarityMin": 0.0604,
+    "clarityMax": 0.1213,
+    "clarityMean": 0.0909,
+    "leanings": [
+      "clean",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": 0.0588
+  },
+  "02 Galactic Neighbourhood": {
+    "kind": "good",
+    "clarityRuns": [
+      0.2638,
+      0.0608
+    ],
+    "clarityMin": 0.0608,
+    "clarityMax": 0.2638,
+    "clarityMean": 0.1623,
+    "leanings": [
+      "clean",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "lofi"
+    ],
+    "manifestClarity": 0.0782
+  },
+  "02 Questionmark 2": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0095,
+      0.0136
+    ],
+    "clarityMin": -0.0095,
+    "clarityMax": 0.0136,
+    "clarityMean": 0.002,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": -0.0243
+  },
+  "02-alder--aeon_04-ef8187a7": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0479,
+      -0.0169
+    ],
+    "clarityMin": -0.0479,
+    "clarityMax": -0.0169,
+    "clarityMean": -0.0324,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": 0.0462
+  },
+  "02-hermeth--berlin_sunrise-1900381f": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0611,
+      -0.032
+    ],
+    "clarityMin": -0.0611,
+    "clarityMax": -0.032,
+    "clarityMean": -0.0466,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": -0.0594
+  },
+  "02-jonny3snares--recovery2-cc54078b": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0114,
+      -0.0353
+    ],
+    "clarityMin": -0.0353,
+    "clarityMax": 0.0114,
+    "clarityMean": -0.0119,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "lofi",
+      "peak_techno"
+    ],
+    "manifestClarity": 0.0094
+  },
+  "03 Highway Lights": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0358,
+      0.1124
+    ],
+    "clarityMin": 0.0358,
+    "clarityMax": 0.1124,
+    "clarityMean": 0.0741,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "clean"
+    ],
+    "genres": [
+      "lofi",
+      "melodic"
+    ],
+    "manifestClarity": 0.1035
+  },
+  "03-eversines--vlaag-oma": {
+    "kind": "good",
+    "clarityRuns": [
+      0.022,
+      0.063
+    ],
+    "clarityMin": 0.022,
+    "clarityMax": 0.063,
+    "clarityMean": 0.0425,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": 0.0353
+  },
+  "04 - Son": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0667,
+      0.2701
+    ],
+    "clarityMin": 0.0667,
+    "clarityMax": 0.2701,
+    "clarityMean": 0.1684,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "clean"
+    ],
+    "genres": [
+      "lofi",
+      "melodic"
+    ],
+    "manifestClarity": 0.0574
+  },
+  "04 No Rat": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0705,
+      0.0598
+    ],
+    "clarityMin": -0.0705,
+    "clarityMax": 0.0598,
+    "clarityMean": -0.0053,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": 0.013
+  },
+  "04-ct_kidobo-racing_thoughts": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.1289,
+      -0.1575
+    ],
+    "clarityMin": -0.1575,
+    "clarityMax": -0.1289,
+    "clarityMean": -0.1432,
+    "leanings": [
+      "muddy",
+      "muddy"
+    ],
+    "genres": [
+      "peak_techno",
+      "melodic"
+    ],
+    "manifestClarity": 0.0759
+  },
+  "04_three days of entropy": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0461,
+      -0.005
+    ],
+    "clarityMin": -0.005,
+    "clarityMax": 0.0461,
+    "clarityMean": 0.0206,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "lofi",
+      "peak_techno"
+    ],
+    "manifestClarity": -0.0529
+  },
+  "05 I Sit On Acid": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0655,
+      -0.0345
+    ],
+    "clarityMin": -0.0655,
+    "clarityMax": -0.0345,
+    "clarityMean": -0.05,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "peak_techno",
+      "peak_techno"
+    ],
+    "manifestClarity": -0.0609
+  },
+  "05-jimmy_batt-the_overture-75e8d5f0": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0126,
+      0.0683
+    ],
+    "clarityMin": 0.0126,
+    "clarityMax": 0.0683,
+    "clarityMean": 0.0404,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "lofi",
+      "lofi"
+    ],
+    "manifestClarity": 0.0942
+  },
+  "06 - It's Ok": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0448,
+      0.0169
+    ],
+    "clarityMin": 0.0169,
+    "clarityMax": 0.0448,
+    "clarityMean": 0.0308,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "lofi",
+      "lofi"
+    ],
+    "manifestClarity": 0.0137
+  },
+  "06-MNLTH-TIME": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0334,
+      -0.068
+    ],
+    "clarityMin": -0.068,
+    "clarityMax": -0.0334,
+    "clarityMean": -0.0507,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": 0.0499
+  },
+  "06-dmx_krew-bad_boy": {
+    "kind": "good",
+    "clarityRuns": [
+      0.1536,
+      0.1249
+    ],
+    "clarityMin": 0.1249,
+    "clarityMax": 0.1536,
+    "clarityMean": 0.1392,
+    "leanings": [
+      "clean",
+      "clean"
+    ],
+    "genres": [
+      "lofi",
+      "melodic"
+    ],
+    "manifestClarity": 0.1481
+  },
+  "10 - Do Something to Forget": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0473,
+      0.1095
+    ],
+    "clarityMin": -0.0473,
+    "clarityMax": 0.1095,
+    "clarityMean": 0.0311,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "clean"
+    ],
+    "genres": [
+      "melodic",
+      "lofi"
+    ],
+    "manifestClarity": 0.0278
+  },
+  "10 - Mikron - Marble Cross": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0011,
+      0.0964
+    ],
+    "clarityMin": 0.0011,
+    "clarityMax": 0.0964,
+    "clarityMean": 0.0488,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "clean"
+    ],
+    "genres": [
+      "lofi",
+      "lofi"
+    ],
+    "manifestClarity": -0.0599
+  },
+  "10 Lifeworld": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0157,
+      0.0026
+    ],
+    "clarityMin": -0.0157,
+    "clarityMax": 0.0026,
+    "clarityMean": -0.0065,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": 0.0116
+  },
+  "11 Spare Parts": {
+    "kind": "good",
+    "clarityRuns": [
+      0.1254,
+      0.1091
+    ],
+    "clarityMin": 0.1091,
+    "clarityMax": 0.1254,
+    "clarityMean": 0.1173,
+    "leanings": [
+      "clean",
+      "clean"
+    ],
+    "genres": [
+      "melodic",
+      "lofi"
+    ],
+    "manifestClarity": 0.1002
+  },
+  "4 - MNLTH Energy": {
+    "kind": "good",
+    "clarityRuns": [
+      0.2364,
+      0.129
+    ],
+    "clarityMin": 0.129,
+    "clarityMax": 0.2364,
+    "clarityMean": 0.1827,
+    "leanings": [
+      "clean",
+      "clean"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": 0.057
+  },
+  "Ali Renault - Stone Tape": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0698,
+      -0.22
+    ],
+    "clarityMin": -0.22,
+    "clarityMax": -0.0698,
+    "clarityMean": -0.1449,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "muddy"
+    ],
+    "genres": [
+      "melodic",
+      "peak_techno"
+    ],
+    "manifestClarity": -0.0228
+  },
+  "CRIMINAL SYSTEM - Psycho Factory (Original Mix)": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0582,
+      0.1097
+    ],
+    "clarityMin": -0.0582,
+    "clarityMax": 0.1097,
+    "clarityMean": 0.0258,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "clean"
+    ],
+    "genres": [
+      "melodic",
+      "peak_techno"
+    ],
+    "manifestClarity": 0.0372
+  },
+  "Craig Richards - My Friend Is Losing His Mind": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0251,
+      -0.0221
+    ],
+    "clarityMin": -0.0221,
+    "clarityMax": 0.0251,
+    "clarityMean": 0.0015,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "lofi",
+      "lofi"
+    ],
+    "manifestClarity": -0.0443
+  },
+  "Fasme - Stretched World -NN016- - 03 Spaceship": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0994,
+      0.0141
+    ],
+    "clarityMin": 0.0141,
+    "clarityMax": 0.0994,
+    "clarityMean": 0.0568,
+    "leanings": [
+      "clean",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": 0.0779
+  },
+  "Ilyes, A.G, Kompo - I Met a Cosmic Girl [www.slider.kz]": {
+    "kind": "good",
+    "clarityRuns": [
+      0.1297,
+      0.1306
+    ],
+    "clarityMin": 0.1297,
+    "clarityMax": 0.1306,
+    "clarityMean": 0.1301,
+    "leanings": [
+      "clean",
+      "clean"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": 0.0224
+  },
+  "J. Mono - Redate II - 06 - NOM2": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0076,
+      -0.0257
+    ],
+    "clarityMin": -0.0257,
+    "clarityMax": 0.0076,
+    "clarityMean": -0.0091,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": 0.0616
+  },
+  "James Shinra - Pinwheel": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0783,
+      -0.0102
+    ],
+    "clarityMin": -0.0783,
+    "clarityMax": -0.0102,
+    "clarityMean": -0.0442,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "peak_techno"
+    ],
+    "manifestClarity": -0.0421
+  },
+  "Jonny3snareS - 6trax - 02 Un-bOx": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.1107,
+      -0.0716
+    ],
+    "clarityMin": -0.1107,
+    "clarityMax": -0.0716,
+    "clarityMean": -0.0912,
+    "leanings": [
+      "muddy",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "bass_music",
+      "bass_music"
+    ],
+    "manifestClarity": 0.0058
+  },
+  "Lanark Artefax - Meszthread (Original Mix)": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.033,
+      -0.2508
+    ],
+    "clarityMin": -0.2508,
+    "clarityMax": -0.033,
+    "clarityMean": -0.1419,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "muddy"
+    ],
+    "genres": [
+      "bass_music",
+      "peak_techno"
+    ],
+    "manifestClarity": -0.0929
+  },
+  "Malin Genie - 808TX & 909TX - 02 909TX (Original Edit)": {
+    "kind": "good",
+    "clarityRuns": [
+      0.1299,
+      0.0375
+    ],
+    "clarityMin": 0.0375,
+    "clarityMax": 0.1299,
+    "clarityMean": 0.0837,
+    "leanings": [
+      "clean",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "lofi",
+      "peak_techno"
+    ],
+    "manifestClarity": 0.131
+  },
+  "Natural Language - Izar": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.003,
+      0.0693
+    ],
+    "clarityMin": -0.003,
+    "clarityMax": 0.0693,
+    "clarityMean": 0.0331,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": -0.0146
+  },
+  "PQ17 - Somnus Ambulo -NN015- - 03 Somnus Ambulo": {
+    "kind": "good",
+    "clarityRuns": [
+      0.1133,
+      0.0816
+    ],
+    "clarityMin": 0.0816,
+    "clarityMax": 0.1133,
+    "clarityMean": 0.0975,
+    "leanings": [
+      "clean",
+      "clean"
+    ],
+    "genres": [
+      "lofi",
+      "melodic"
+    ],
+    "manifestClarity": 0.0647
+  },
+  "Patrick Holland - Classless Act": {
+    "kind": "good",
+    "clarityRuns": [
+      0.2125,
+      0.0228
+    ],
+    "clarityMin": 0.0228,
+    "clarityMax": 0.2125,
+    "clarityMean": 0.1177,
+    "leanings": [
+      "clean",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "lofi",
+      "melodic"
+    ],
+    "manifestClarity": 0.2524
+  },
+  "Raxon - Acid Call (Original Mix) 131": {
+    "kind": "good",
+    "clarityRuns": [
+      0.1782,
+      0.1931
+    ],
+    "clarityMin": 0.1782,
+    "clarityMax": 0.1931,
+    "clarityMean": 0.1856,
+    "leanings": [
+      "clean",
+      "clean"
+    ],
+    "genres": [
+      "peak_techno",
+      "lofi"
+    ],
+    "manifestClarity": 0.0962
+  },
+  "Rolando Simmons - Loom 303": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0711,
+      0.1317
+    ],
+    "clarityMin": 0.0711,
+    "clarityMax": 0.1317,
+    "clarityMean": 0.1014,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "clean"
+    ],
+    "genres": [
+      "lofi",
+      "lofi"
+    ],
+    "manifestClarity": 0.0512
+  },
+  "VFO89 - KRX03 -Special Edition- - 01 VFO89 - Across The Red Sea": {
+    "kind": "good",
+    "clarityRuns": [
+      0.0027,
+      -0.0223
+    ],
+    "clarityMin": -0.0223,
+    "clarityMax": 0.0027,
+    "clarityMean": -0.0098,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "lofi",
+      "melodic"
+    ],
+    "manifestClarity": -0.0596
+  },
+  "VFO89 aka MERO - A-B TAPE - 05 Evidance": {
+    "kind": "good",
+    "clarityRuns": [
+      -0.0425,
+      -0.0577
+    ],
+    "clarityMin": -0.0577,
+    "clarityMax": -0.0425,
+    "clarityMean": -0.0501,
+    "leanings": [
+      "borderline (clean vs muddy)",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": -0.0172
+  },
+  "castaway": {
+    "kind": "anchor",
+    "clarityRuns": [
+      -0.1672,
+      -0.0173
+    ],
+    "clarityMin": -0.1672,
+    "clarityMax": -0.0173,
+    "clarityMean": -0.0922,
+    "leanings": [
+      "muddy",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "lofi"
+    ],
+    "manifestClarity": -0.1521
+  },
+  "for my dead dogs v2": {
+    "kind": "anchor",
+    "clarityRuns": [
+      -0.152,
+      -0.1256
+    ],
+    "clarityMin": -0.152,
+    "clarityMax": -0.1256,
+    "clarityMean": -0.1388,
+    "leanings": [
+      "muddy",
+      "muddy"
+    ],
+    "genres": [
+      "peak_techno",
+      "peak_techno"
+    ],
+    "manifestClarity": -0.1618
+  },
+  "the blue of distance v2": {
+    "kind": "anchor",
+    "clarityRuns": [
+      -0.1186,
+      -0.0252
+    ],
+    "clarityMin": -0.1186,
+    "clarityMax": -0.0252,
+    "clarityMean": -0.0719,
+    "leanings": [
+      "muddy",
+      "borderline (clean vs muddy)"
+    ],
+    "genres": [
+      "melodic",
+      "melodic"
+    ],
+    "manifestClarity": -0.0845
+  }
+}

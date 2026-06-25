@@ -1,0 +1,116 @@
+====================================================================================================
+OFFLINE second-opinion logistic-regression EXPERIMENT (deterministic features only)
+  good=46  real-anchors=3  synthetic strong/extreme=36  synthetic subtle=30
+  features (18): integratedLufs, loudnessRangeLu, plrDb, psrDb, crestFactorDb, dynamicRangeDr, truePeakDbtp, tiltDbPerOct, spectralCentroidHz, subRumbleDb, targetDeviationDb, mudRatio, highMidShare, stereoCorrelation, widthIndex, bassCorrelation, punch, transientCrestDb
+  CLAP clarity EXCLUDED (non-deterministic). Tiny-n: read as directional only.
+====================================================================================================
+
+LEAVE-ONE-OUT on the CLEAR set (n=85): accuracy=0.741  ROC-AUC=0.817
+  good      LOO P(good): mean=0.66 min=0.00  (want high)
+  negatives LOO P(good): mean=0.34 max=0.86  (want low)
+
+  LOO misclassifications on the clear set (model vs true label):
+    01 Questionmark 1                              tier=good    true=good P(good)=0.18
+    02 Questionmark 2                              tier=good    true=good P(good)=0.41
+    04 No Rat                                      tier=good    true=good P(good)=0.39
+    04_three days of entropy                       tier=good    true=good P(good)=0.38
+    05 I Sit On Acid                               tier=good    true=good P(good)=0.00
+    06 - It's Ok                                   tier=good    true=good P(good)=0.27
+    06-MNLTH-TIME                                  tier=good    true=good P(good)=0.31
+    10 - Do Something to Forget                    tier=good    true=good P(good)=0.13
+    James Shinra - Pinwheel                        tier=good    true=good P(good)=0.32
+    Natural Language - Izar                        tier=good    true=good P(good)=0.27
+    VFO89 - KRX03 -Special Edition- - 01 VFO89 - A tier=good    true=good P(good)=0.30
+    9b42d6cceb__mud__strong                        tier=strong  true=neg P(good)=0.52
+    9b42d6cceb__crushed__strong                    tier=strong  true=neg P(good)=0.77
+    9b42d6cceb__narrow__strong                     tier=strong  true=neg P(good)=0.84
+    3e6f6db4a9__mud__strong                        tier=strong  true=neg P(good)=0.63
+    3e6f6db4a9__harsh__strong                      tier=strong  true=neg P(good)=0.57
+    3e6f6db4a9__crushed__strong                    tier=strong  true=neg P(good)=0.86
+    3e6f6db4a9__narrow__strong                     tier=strong  true=neg P(good)=0.84
+    b2ed8a3ca4__narrow__strong                     tier=strong  true=neg P(good)=0.59
+    b2ed8a3ca4__narrow__extreme                    tier=extreme true=neg P(good)=0.58
+    4345651dca__crushed__strong                    tier=strong  true=neg P(good)=0.66
+    4345651dca__narrow__strong                     tier=strong  true=neg P(good)=0.60
+
+Standardized feature weights (final clear-set fit; + => pushes toward GOOD):
+    bassCorrelation      +0.84
+    tiltDbPerOct         +0.75
+    highMidShare         -0.68
+    targetDeviationDb    +0.68
+    integratedLufs       +0.50
+    stereoCorrelation    +0.47
+    subRumbleDb          -0.42
+    spectralCentroidHz   -0.41
+    plrDb                +0.36
+    psrDb                -0.34
+    widthIndex           +0.28
+    mudRatio             -0.26
+    truePeakDbtp         +0.14
+    crestFactorDb        +0.10
+    loudnessRangeLu      -0.08
+    transientCrestDb     +0.07
+    dynamicRangeDr       +0.04
+    punch                -0.00
+
+----------------------------------------------------------------------------------------------------
+SOFT-BOUNDARY TEST — held-out SUBTLE ablations (a competent mixer's borderline mixes)
+  good in-sample P(good): p10=0.40 median=0.75 min=0.16
+  subtle      P(good):    median=0.32 min=0.04 max=0.80
+  subtle ablations scoring >= good p10 P(good) (i.e. INSIDE the good cloud): 12/30
+  per subtle ablation (sorted by P(good), lowest = most separable):
+    bass_phase  07d59e0d1a__bass_phase__subtle           P(good)=0.04  [reads-neg]
+    bass_phase  4345651dca__bass_phase__subtle           P(good)=0.05  [reads-neg]
+    harsh       07d59e0d1a__harsh__subtle                P(good)=0.12  [reads-neg]
+    rumble      07d59e0d1a__rumble__subtle               P(good)=0.13  [reads-neg]
+    rumble      b2ed8a3ca4__rumble__subtle               P(good)=0.15  [reads-neg]
+    mud         07d59e0d1a__mud__subtle                  P(good)=0.17  [reads-neg]
+    bass_phase  b2ed8a3ca4__bass_phase__subtle           P(good)=0.20  [reads-neg]
+    harsh       b2ed8a3ca4__harsh__subtle                P(good)=0.23  [reads-neg]
+    bass_phase  9b42d6cceb__bass_phase__subtle           P(good)=0.24  [reads-neg]
+    crushed     07d59e0d1a__crushed__subtle              P(good)=0.24  [reads-neg]
+    bass_phase  3e6f6db4a9__bass_phase__subtle           P(good)=0.24  [reads-neg]
+    rumble      9b42d6cceb__rumble__subtle               P(good)=0.28  [reads-neg]
+    rumble      4345651dca__rumble__subtle               P(good)=0.30  [reads-neg]
+    mud         b2ed8a3ca4__mud__subtle                  P(good)=0.31  [reads-neg]
+    narrow      07d59e0d1a__narrow__subtle               P(good)=0.31  [reads-neg]
+    harsh       4345651dca__harsh__subtle                P(good)=0.32  [reads-neg]
+    mud         4345651dca__mud__subtle                  P(good)=0.35  [uncertain]
+    rumble      3e6f6db4a9__rumble__subtle               P(good)=0.40  [uncertain]
+    crushed     b2ed8a3ca4__crushed__subtle              P(good)=0.44  [uncertain]
+    narrow      b2ed8a3ca4__narrow__subtle               P(good)=0.49  [uncertain]
+    crushed     4345651dca__crushed__subtle              P(good)=0.51  [uncertain]
+    narrow      4345651dca__narrow__subtle               P(good)=0.52  [uncertain]
+    harsh       9b42d6cceb__harsh__subtle                P(good)=0.54  [uncertain]
+    mud         9b42d6cceb__mud__subtle                  P(good)=0.59  [uncertain]
+    harsh       3e6f6db4a9__harsh__subtle                P(good)=0.67  [reads-good]
+    mud         3e6f6db4a9__mud__subtle                  P(good)=0.70  [reads-good]
+    crushed     9b42d6cceb__crushed__subtle              P(good)=0.73  [reads-good]
+    narrow      9b42d6cceb__narrow__subtle               P(good)=0.77  [reads-good]
+    narrow      3e6f6db4a9__narrow__subtle               P(good)=0.80  [reads-good]
+    crushed     3e6f6db4a9__crushed__subtle              P(good)=0.80  [reads-good]
+
+  subtle separability by flaw (mean P(good); lower = the grader-feature set still sees it):
+    bass_phase   mean P(good)=0.15
+    rumble       mean P(good)=0.25
+    harsh        mean P(good)=0.38
+    mud          mean P(good)=0.42
+    crushed      mean P(good)=0.54
+    narrow       mean P(good)=0.58
+
+----------------------------------------------------------------------------------------------------
+MODEL vs HEURISTIC disagreements (candidates for threshold review):
+  GOOD tracks with the LOWEST model confidence (heuristic says good):
+    05 I Sit On Acid                               P(good)=0.16  heuristic=55.0
+    10 - Do Something to Forget                    P(good)=0.22  heuristic=96.6
+    01 Questionmark 1                              P(good)=0.26  heuristic=76.8
+    Natural Language - Izar                        P(good)=0.30  heuristic=81.3
+    James Shinra - Pinwheel                        P(good)=0.37  heuristic=98.7
+  STRONG ablations the model still rates most GOOD (a flaw it underweights):
+    3e6f6db4a9__narrow__strong                     P(good)=0.79  heuristic=94.4
+    9b42d6cceb__narrow__strong                     P(good)=0.78  heuristic=95.1
+    3e6f6db4a9__crushed__strong                    P(good)=0.77  heuristic=86.0
+    9b42d6cceb__crushed__strong                    P(good)=0.69  heuristic=87.8
+    4345651dca__crushed__strong                    P(good)=0.53  heuristic=79.1
+
+Wrote /Users/wm/Documents/DEVELOPMENT/wav-analyzer/apps/api/_classifier_experiment_results.json

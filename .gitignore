@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+.turbo/
+**/tsconfig.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Env / local (NEVER commit secrets / API keys)
+.env
+.env.*
+!.env.example
+*.local
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+*.out
+npm-debug.log*
+
+# Audio (large / potentially copyrighted) — never commit
+*.wav
+*.tmp.wav
+
+# Generated caches, runtime state & research data (large/binary)
+apps/api/tmp/
+apps/api/stem_cache/
+apps/api/deep_cache/
+apps/api/counterfactual_cache/
+apps/api/analysis_history/
+apps/api/label_store/
+apps/api/jobs_registry/
+apps/api/reference_library/
+apps/api/_ablations/
+apps/api/_ablations*/

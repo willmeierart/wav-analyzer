@@ -1,0 +1,25 @@
+{
+  "name": "wav-analyzer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rekordbox-style WAV waveform renderer + in-depth mixdown/arrangement analysis.",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "concurrently --kill-others --names \"api,web\" --prefix-colors \"blue.bold,magenta.bold\" \"pnpm --filter @wav-analyzer/api dev\" \"pnpm --filter @wav-analyzer/web dev\"",
+    "start": "pnpm dev",
+    "setup": "pnpm install && pnpm --filter @wav-analyzer/api setup",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "api": "pnpm --filter @wav-analyzer/api dev",
+    "web": "pnpm --filter @wav-analyzer/web dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  }
+}
