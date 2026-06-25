@@ -103,3 +103,7 @@ OpenAI-compatible endpoint (OpenRouter, Anthropic, local Ollama) via
   output carries calibrated confidence.
 - The composite quality score is a documented weighted function of measured
   metrics; each sub-score exposes its exact inputs so it is fully auditable.
+
+## License
+
+[MIT](./LICENSE) © willmeierart

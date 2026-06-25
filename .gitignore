@@ -46,5 +46,8 @@ apps/api/analysis_history/
 apps/api/label_store/
 apps/api/jobs_registry/
 apps/api/reference_library/
-apps/api/_ablations/
-apps/api/_ablations*/
+
+# Private R&D / scratch artifacts (underscore-prefixed): calibration logs,
+# corpus manifests, ablations, probes. Kept local only — contain personal
+# file paths and are not part of the shipped application.
+apps/api/_*
